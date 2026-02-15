@@ -1,0 +1,4 @@
+.project-card { border: 1px solid #ccc; padding: 10px; margin: 10px 0; }
+.priority-high { color: red; }
+.priority-medium { color: orange; }
+.priority-low { color: blue; }
